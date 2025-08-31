@@ -1,0 +1,89 @@
+// Sistema de posts automático - adicione novos posts aqui
+export const posts = [
+  {
+    title: "ChatGPT-5: O Que Esperar da Próxima Geração de IA",
+    description: "Descubra as principais novidades e melhorias que o ChatGPT-5 promete trazer para o mundo da inteligência artificial.",
+    slug: "chatgpt-5-proxima-geracao",
+    category: "IA Generativa",
+    publishDate: "2025-01-15",
+    readTime: "8 min",
+    image: "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg",
+    tags: ["ChatGPT", "OpenAI", "IA Generativa", "GPT-5", "Tecnologia"],
+    featured: true
+  },
+  {
+    title: "IA na Medicina: Revolucionando Diagnósticos em 2025",
+    description: "Como a inteligência artificial está transformando o setor de saúde e melhorando a precisão dos diagnósticos médicos.",
+    slug: "ia-medicina-diagnosticos-2025",
+    category: "IA em Saúde",
+    publishDate: "2025-01-10",
+    readTime: "12 min",
+    image: "https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg",
+    tags: ["IA Médica", "Diagnósticos", "Saúde Digital", "Machine Learning", "Radiologia"],
+    featured: true
+  },
+  {
+    title: "Automação Inteligente: O Futuro do Trabalho",
+    description: "Explore como a IA está redefinindo o mercado de trabalho e quais profissões serão mais impactadas.",
+    slug: "automacao-inteligente-futuro-trabalho",
+    category: "Automação",
+    publishDate: "2025-01-08",
+    readTime: "10 min",
+    image: "https://images.pexels.com/photos/8386427/pexels-photo-8386427.jpeg",
+    tags: ["Automação", "Futuro do Trabalho", "IA", "RPA", "Transformação Digital"],
+    featured: true
+  },
+  {
+    title: "Machine Learning: Algoritmos que Estão Mudando o Mundo",
+    description: "Entenda os principais algoritmos de ML e como eles estão sendo aplicados em diferentes indústrias.",
+    slug: "machine-learning-algoritmos-mudando-mundo",
+    category: "Machine Learning",
+    publishDate: "2025-01-05",
+    readTime: "15 min",
+    image: "https://images.pexels.com/photos/8386422/pexels-photo-8386422.jpeg",
+    tags: ["Machine Learning", "Algoritmos", "Data Science", "Python", "TensorFlow"],
+    featured: false
+  },
+  {
+    title: "Deep Learning: Redes Neurais e Visão Computacional",
+    description: "Explore as aplicações mais avançadas de deep learning em reconhecimento de imagens e processamento visual.",
+    slug: "deep-learning-redes-neurais-visao-computacional",
+    category: "Deep Learning",
+    publishDate: "2025-01-03",
+    readTime: "13 min",
+    image: "https://images.pexels.com/photos/8386425/pexels-photo-8386425.jpeg",
+    tags: ["Deep Learning", "Redes Neurais", "Visão Computacional", "CNN", "PyTorch"],
+    featured: false
+  },
+  {
+    title: "Ética em IA: Desafios e Responsabilidades",
+    description: "Discussão sobre os dilemas éticos da inteligência artificial e como desenvolver IA responsável.",
+    slug: "etica-ia-desafios-responsabilidades",
+    category: "Ética em IA",
+    publishDate: "2025-01-01",
+    readTime: "11 min",
+    image: "https://images.pexels.com/photos/8386430/pexels-photo-8386430.jpeg",
+    tags: ["Ética", "IA Responsável", "Bias", "Transparência", "Governança"],
+    featured: false
+  }
+];
+
+// Função para obter posts por categoria
+export function getPostsByCategory(category) {
+  return posts.filter(post => post.category === category);
+}
+
+// Função para obter posts em destaque
+export function getFeaturedPosts() {
+  return posts.filter(post => post.featured);
+}
+
+// Função para obter todos os posts ordenados por data
+export function getAllPosts() {
+  return posts.sort((a, b) => new Date(b.publishDate) - new Date(a.publishDate));
+}
+
+// Função para obter post por slug
+export function getPostBySlug(slug) {
+  return posts.find(post => post.slug === slug);
+}
