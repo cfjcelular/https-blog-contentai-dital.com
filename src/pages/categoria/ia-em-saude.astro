@@ -18,14 +18,14 @@ const categoryPosts = [
   <header class="header">
     <nav class="nav">
       <div class="nav-container">
-        <a href="/" class="logo">
+        <a href={import.meta.env.BASE_URL} class="logo">
           <h1>IA Trends</h1>
         </a>
         <div class="nav-links">
-          <a href="/">Home</a>
-          <a href="/blog">Blog</a>
-          <a href="/categorias">Categorias</a>
-          <a href="/sobre">Sobre</a>
+          <a href={import.meta.env.BASE_URL}>Home</a>
+          <a href={`${import.meta.env.BASE_URL}blog`}>Blog</a>
+          <a href={`${import.meta.env.BASE_URL}categorias`}>Categorias</a>
+          <a href={`${import.meta.env.BASE_URL}sobre`}>Sobre</a>
         </div>
       </div>
     </nav>
@@ -35,9 +35,9 @@ const categoryPosts = [
     <section class="category-header">
       <div class="container">
         <nav class="breadcrumb">
-          <a href="/">Home</a>
+          <a href={import.meta.env.BASE_URL}>Home</a>
           <span>→</span>
-          <a href="/categorias">Categorias</a>
+          <a href={`${import.meta.env.BASE_URL}categorias`}>Categorias</a>
           <span>→</span>
           <span>IA em Saúde</span>
         </nav>
@@ -72,10 +72,10 @@ const categoryPosts = [
                   <span class="read-time">{post.readTime}</span>
                 </div>
                 <h2 class="post-title">
-                  <a href={`/blog/${post.slug}`}>{post.title}</a>
+                  <a href={`${import.meta.env.BASE_URL}blog/${post.slug}`}>{post.title}</a>
                 </h2>
                 <p class="post-description">{post.description}</p>
-                <a href={`/blog/${post.slug}`} class="read-more">
+                <a href={`${import.meta.env.BASE_URL}blog/${post.slug}`} class="read-more">
                   Ler mais →
                 </a>
               </div>
@@ -97,16 +97,16 @@ const categoryPosts = [
       <div class="footer-links">
         <div class="link-group">
           <h4>Navegação</h4>
-          <a href="/">Home</a>
-          <a href="/blog">Blog</a>
-          <a href="/categorias">Categorias</a>
-          <a href="/sobre">Sobre</a>
+          <a href={import.meta.env.BASE_URL}>Home</a>
+          <a href={`${import.meta.env.BASE_URL}blog`}>Blog</a>
+          <a href={`${import.meta.env.BASE_URL}categorias`}>Categorias</a>
+          <a href={`${import.meta.env.BASE_URL}sobre`}>Sobre</a>
         </div>
         <div class="link-group">
           <h4>Recursos</h4>
-          <a href="/rss.xml">RSS Feed</a>
-          <a href="/sitemap.xml">Sitemap</a>
-          <a href="/privacidade">Privacidade</a>
+          <a href={`${import.meta.env.BASE_URL}rss.xml`}>RSS Feed</a>
+          <a href={`${import.meta.env.BASE_URL}sitemap.xml`}>Sitemap</a>
+          <a href={`${import.meta.env.BASE_URL}privacidade`}>Privacidade</a>
         </div>
       </div>
     </div>
