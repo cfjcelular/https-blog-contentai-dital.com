@@ -1,6 +1,17 @@
 // Sistema de posts automático - adicione novos posts aqui
 export const posts = [
   {
+    title: "Serasa Empresas: IA para cuidar do caixa e da cobrança pelo celular",
+    description: "O novo aplicativo Serasa Empresas reúne agentes de IA para fluxo de caixa e cobrança, explicação do Score PJ e negociação de dívidas do CNPJ em um só lugar.",
+    slug: "serasa-empresas-ia-pequenos-negocios",
+    category: "Automação",
+    publishDate: "2026-12-16",
+    readTime: "4 min",
+    image: "https://images.pexels.com/photos/8386427/pexels-photo-8386427.jpeg",
+    tags: ["Serasa Empresas", "Pequenos Negócios", "Agentes de IA", "Gestão Financeira", "Automação"],
+    featured: true
+  },
+  {
     title: "Skydive: o ChatGPT agora opera seu computador por voz",
     description: "A OpenAI apresentou o Skydive, recurso que faz o ChatGPT ver a tela e executar tarefas no Mac com instruções por voz ou texto.",
     slug: "skydive-chatgpt-opera-computador",
