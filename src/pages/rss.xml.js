@@ -4,20 +4,38 @@ const posts = [
   {
     title: "ChatGPT-5: O Que Esperar da Próxima Geração de IA",
     description: "Descubra as principais novidades e melhorias que o ChatGPT-5 promete trazer para o mundo da inteligência artificial.",
-    link: "/blog/chatgpt-5-proxima-geracao",
+    link: `${import.meta.env.BASE_URL}blog/chatgpt-5-proxima-geracao`,
     pubDate: new Date('2025-01-15'),
   },
   {
     title: "IA na Medicina: Revolucionando Diagnósticos em 2025",
     description: "Como a inteligência artificial está transformando o setor de saúde e melhorando a precisão dos diagnósticos médicos.",
-    link: "/blog/ia-medicina-diagnosticos-2025",
+    link: `${import.meta.env.BASE_URL}blog/ia-medicina-diagnosticos-2025`,
     pubDate: new Date('2025-01-10'),
   },
   {
     title: "Automação Inteligente: O Futuro do Trabalho",
     description: "Explore como a IA está redefinindo o mercado de trabalho e quais profissões serão mais impactadas.",
-    link: "/blog/automacao-inteligente-futuro-trabalho",
+    link: `${import.meta.env.BASE_URL}blog/automacao-inteligente-futuro-trabalho`,
     pubDate: new Date('2025-01-08'),
+  },
+  {
+    title: "Machine Learning: Algoritmos que Estão Mudando o Mundo",
+    description: "Entenda os principais algoritmos de ML e como eles estão sendo aplicados em diferentes indústrias.",
+    link: `${import.meta.env.BASE_URL}blog/machine-learning-algoritmos-mudando-mundo`,
+    pubDate: new Date('2025-01-05'),
+  },
+  {
+    title: "Deep Learning: Redes Neurais e Visão Computacional",
+    description: "Explore as aplicações mais avançadas de deep learning em reconhecimento de imagens e processamento visual.",
+    link: `${import.meta.env.BASE_URL}blog/deep-learning-redes-neurais-visao-computacional`,
+    pubDate: new Date('2025-01-03'),
+  },
+  {
+    title: "Ética em IA: Desafios e Responsabilidades",
+    description: "Discussão sobre os dilemas éticos da inteligência artificial e como desenvolver IA responsável.",
+    link: `${import.meta.env.BASE_URL}blog/etica-ia-desafios-responsabilidades`,
+    pubDate: new Date('2025-01-01'),
   }
 ];
 
@@ -25,7 +43,7 @@ export function GET(context) {
   return rss({
     title: 'IA Trends Blog',
     description: 'Descubra as últimas tendências em inteligência artificial, machine learning e tecnologia.',
-    site: context.site,
+    site: new URL(import.meta.env.BASE_URL, context.site),
     items: posts.map(post => ({
       title: post.title,
       description: post.description,

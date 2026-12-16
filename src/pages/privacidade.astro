@@ -6,14 +6,14 @@ import Layout from '../layouts/Layout.astro';
   <header class="header">
     <nav class="nav">
       <div class="nav-container">
-        <a href="/" class="logo">
+        <a href={import.meta.env.BASE_URL} class="logo">
           <h1>IA Trends</h1>
         </a>
         <div class="nav-links">
-          <a href="/">Home</a>
-          <a href="/blog">Blog</a>
-          <a href="/categorias">Categorias</a>
-          <a href="/sobre">Sobre</a>
+          <a href={import.meta.env.BASE_URL}>Home</a>
+          <a href={`${import.meta.env.BASE_URL}blog`}>Blog</a>
+          <a href={`${import.meta.env.BASE_URL}categorias`}>Categorias</a>
+          <a href={`${import.meta.env.BASE_URL}sobre`}>Sobre</a>
         </div>
       </div>
     </nav>
@@ -135,7 +135,7 @@ import Layout from '../layouts/Layout.astro';
             Se você tiver dúvidas sobre esta política de privacidade ou quiser exercer seus direitos, entre em contato conosco:
           </p>
           <div class="contact-info">
-            <p><strong>Email:</strong> privacidade@iatrendsblog.com</p>
+            <p><strong>Email:</strong> clodoaldofsj123@gmail.com</p>
             <p><strong>Resposta:</strong> Respondemos em até 48 horas</p>
           </div>
 
@@ -162,16 +162,16 @@ import Layout from '../layouts/Layout.astro';
       <div class="footer-links">
         <div class="link-group">
           <h4>Navegação</h4>
-          <a href="/">Home</a>
-          <a href="/blog">Blog</a>
-          <a href="/categorias">Categorias</a>
-          <a href="/sobre">Sobre</a>
+          <a href={import.meta.env.BASE_URL}>Home</a>
+          <a href={`${import.meta.env.BASE_URL}blog`}>Blog</a>
+          <a href={`${import.meta.env.BASE_URL}categorias`}>Categorias</a>
+          <a href={`${import.meta.env.BASE_URL}sobre`}>Sobre</a>
         </div>
         <div class="link-group">
           <h4>Recursos</h4>
-          <a href="/rss.xml">RSS Feed</a>
-          <a href="/sitemap.xml">Sitemap</a>
-          <a href="/privacidade">Privacidade</a>
+          <a href={`${import.meta.env.BASE_URL}rss.xml`}>RSS Feed</a>
+          <a href={`${import.meta.env.BASE_URL}sitemap.xml`}>Sitemap</a>
+          <a href={`${import.meta.env.BASE_URL}privacidade`}>Privacidade</a>
         </div>
       </div>
     </div>

@@ -1,5 +1,5 @@
 export async function GET() {
-  const baseUrl = 'https://ia-trends-blog.netlify.app';
+  const baseUrl = 'https://cfjcelular.github.io/https-blog-contentai-dital.com';
   
   const posts = [
     {
@@ -13,6 +13,18 @@ export async function GET() {
     {
       slug: 'automacao-inteligente-futuro-trabalho',
       lastmod: '2025-01-08'
+    },
+    {
+      slug: 'machine-learning-algoritmos-mudando-mundo',
+      lastmod: '2025-01-05'
+    },
+    {
+      slug: 'deep-learning-redes-neurais-visao-computacional',
+      lastmod: '2025-01-03'
+    },
+    {
+      slug: 'etica-ia-desafios-responsabilidades',
+      lastmod: '2025-01-01'
     }
   ];
 
