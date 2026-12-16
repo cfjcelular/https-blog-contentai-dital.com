@@ -1,6 +1,17 @@
 // Sistema de posts automático - adicione novos posts aqui
 export const posts = [
   {
+    title: "Skydive: o ChatGPT agora opera seu computador por voz",
+    description: "A OpenAI apresentou o Skydive, recurso que faz o ChatGPT ver a tela e executar tarefas no Mac com instruções por voz ou texto.",
+    slug: "skydive-chatgpt-opera-computador",
+    category: "IA Generativa",
+    publishDate: "2026-12-16",
+    readTime: "6 min",
+    image: "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg",
+    tags: ["OpenAI", "ChatGPT", "Skydive", "Agentes de IA"],
+    featured: true
+  },
+  {
     title: "ChatGPT-5: O Que Esperar da Próxima Geração de IA",
     description: "Descubra as principais novidades e melhorias que o ChatGPT-5 promete trazer para o mundo da inteligência artificial.",
     slug: "chatgpt-5-proxima-geracao",
