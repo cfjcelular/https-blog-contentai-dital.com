@@ -1,0 +1,84 @@
+---
+import BlogLayout from '../../layouts/BlogLayout.astro';
+---
+
+<BlogLayout
+  title="Deep Learning: Redes Neurais e Visão Computacional"
+  description="Explore as aplicações mais avançadas de deep learning em reconhecimento de imagens e processamento visual."
+  publishDate="2025-01-03"
+  category="Deep Learning"
+  tags={["Deep Learning", "Redes Neurais", "Visão Computacional", "CNN", "PyTorch"]}
+  readTime="13 min"
+>
+  <p>Ensinar um computador a enxergar parecia ficção científica até pouco tempo atrás. Hoje, o celular reconhece rostos em fotos, carros leem placas de trânsito e aplicativos traduzem textos apontando a câmera. Por trás de tudo isso está o deep learning — e, em especial, as redes neurais convolucionais, conhecidas pela sigla CNN.</p>
+
+  <p>Neste artigo, você vai entender como essas redes "veem" imagens, por que elas superaram os métodos antigos e onde a visão computacional já está sendo aplicada no Brasil e no mundo.</p>
+
+  <h2>O Que É Deep Learning?</h2>
+
+  <p>Deep learning é a parte do machine learning que usa redes neurais profundas, com muitas camadas. Cada camada aprende a reconhecer padrões um pouco mais complexos que a anterior. Numa rede que analisa fotos, as primeiras camadas detectam bordas e cantos; as seguintes combinam essas bordas em formas; as últimas reconhecem objetos inteiros, como um rosto, um carro ou um cachorro.</p>
+
+  <p>O grande salto aconteceu quando três coisas se juntaram: grandes volumes de imagens rotuladas, placas de vídeo (GPUs) potentes para treinar as redes e arquiteturas melhores. A partir daí, a precisão do reconhecimento de imagens disparou e ultrapassou, em alguns testes, até o desempenho humano.</p>
+
+  <h2>Como uma CNN Enxerga</h2>
+
+  <p>A CNN (Convolutional Neural Network) foi desenhada especialmente para imagens. Em vez de olhar a foto inteira de uma vez, ela desliza pequenos filtros pela imagem procurando padrões locais — uma linha vertical aqui, uma curva ali. Os principais componentes são:</p>
+
+  <ul>
+    <li><strong>Camadas de convolução:</strong> aplicam filtros que detectam características como bordas, texturas e formas</li>
+    <li><strong>Camadas de pooling:</strong> reduzem o tamanho da imagem, mantendo o que importa e diminuindo o custo de cálculo</li>
+    <li><strong>Funções de ativação:</strong> introduzem a não linearidade que permite aprender padrões complexos</li>
+    <li><strong>Camadas finais:</strong> combinam tudo e produzem a resposta, por exemplo "92% de chance de ser um gato"</li>
+  </ul>
+
+  <p>Outra técnica essencial é a <strong>transferência de aprendizado</strong>: em vez de treinar uma rede do zero, aproveita-se uma rede já treinada com milhões de imagens e ajusta-se apenas a parte final para a nova tarefa. Isso permite criar sistemas de visão eficientes com poucas centenas de fotos próprias.</p>
+
+  <blockquote>
+    "Uma CNN não vê uma foto como nós: ela vê números. Mas, camada após camada, esses números viram bordas, formas, objetos — e, no fim, compreensão."
+  </blockquote>
+
+  <h2>Aplicações que Já Fazem Parte do Dia a Dia</h2>
+
+  <h3>Segurança e Acesso</h3>
+  <ul>
+    <li><strong>Desbloqueio facial:</strong> o celular reconhece o dono em frações de segundo</li>
+    <li><strong>Leitura de placas:</strong> pedágios e estacionamentos sem parar o carro</li>
+    <li><strong>Monitoramento:</strong> detecção de comportamentos e objetos em câmeras</li>
+  </ul>
+
+  <h3>Saúde</h3>
+  <ul>
+    <li><strong>Análise de exames de imagem:</strong> apoio na detecção de lesões e anomalias</li>
+    <li><strong>Triagem:</strong> priorização dos casos mais urgentes para o médico</li>
+    <li><strong>Contagem e medição:</strong> tarefas repetitivas feitas com consistência</li>
+  </ul>
+
+  <h3>Comércio, Indústria e Agro</h3>
+  <ul>
+    <li><strong>Inspeção de qualidade:</strong> defeitos detectados na linha de produção</li>
+    <li><strong>Busca visual:</strong> fotografar um produto e encontrar o mesmo na loja</li>
+    <li><strong>Agricultura de precisão:</strong> drones que identificam pragas e falhas na plantação</li>
+    <li><strong>Carros autônomos:</strong> leitura de faixas, pedestres, sinais e outros veículos</li>
+  </ul>
+
+  <h2>As Ferramentas Mais Usadas</h2>
+
+  <p>Quem trabalha com deep learning hoje usa principalmente duas bibliotecas, ambas gratuitas:</p>
+
+  <ul>
+    <li><strong>PyTorch:</strong> favorito em pesquisa e em muitos produtos, pela flexibilidade</li>
+    <li><strong>TensorFlow:</strong> muito usado em produção e em dispositivos móveis</li>
+  </ul>
+
+  <p>Com elas, e com modelos prontos disponíveis publicamente, uma pequena empresa consegue, por exemplo, treinar um sistema para reconhecer os produtos da própria prateleira sem montar uma equipe de cientistas.</p>
+
+  <h2>Desafios e Cuidados</h2>
+
+  <p>A visão computacional também levanta questões sérias. Sistemas de reconhecimento facial podem errar mais com determinados grupos de pessoas se os dados de treino não forem representativos. Câmeras inteligentes mexem com privacidade: quem guarda as imagens, por quanto tempo e com qual finalidade? Além disso, redes profundas consomem muita energia no treinamento e podem ser enganadas por pequenas alterações quase invisíveis na imagem.</p>
+
+  <p>Por isso, usar deep learning de forma responsável exige testar o sistema com dados reais, medir os erros por grupo de pessoas e manter um humano no circuito nas decisões importantes.</p>
+
+  <h2>Conclusão</h2>
+
+  <p>As redes neurais convolucionais transformaram a visão computacional de promessa em produto: estão no bolso, no hospital, na fábrica e no campo. Entender como elas aprendem — camada por camada, do pixel ao objeto — ajuda a enxergar tanto o potencial quanto os limites dessa tecnologia. E o melhor: com ferramentas gratuitas como PyTorch e TensorFlow, esse conhecimento está ao alcance de qualquer pessoa disposta a estudar.</p>
+</BlogLayout>
