@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'serasa-empresas-ia-pequenos-negocios',
+      lastmod: '2026-12-16'
+    },
+    {
       slug: 'skydive-chatgpt-opera-computador',
       lastmod: '2026-12-16'
     },

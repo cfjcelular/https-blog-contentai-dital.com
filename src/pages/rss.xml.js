@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "Serasa Empresas: IA para cuidar do caixa e da cobrança pelo celular",
+    description: "O novo aplicativo Serasa Empresas reúne agentes de IA para fluxo de caixa e cobrança, explicação do Score PJ e negociação de dívidas do CNPJ em um só lugar.",
+    link: `${import.meta.env.BASE_URL}blog/serasa-empresas-ia-pequenos-negocios`,
+    pubDate: new Date('2026-12-16'),
+  },
+  {
     title: "Skydive: o ChatGPT agora opera seu computador por voz",
     description: "A OpenAI apresentou o Skydive, recurso que faz o ChatGPT ver a tela e executar tarefas no Mac com instruções por voz ou texto.",
     link: `${import.meta.env.BASE_URL}blog/skydive-chatgpt-opera-computador`,
