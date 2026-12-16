@@ -19,7 +19,7 @@ const imageUrl = image ? new URL(image, Astro.site) : null;
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL}favicon.svg`} />
     <meta name="generator" content={Astro.generator} />
     
     <!-- SEO Meta Tags -->
@@ -58,7 +58,7 @@ const imageUrl = image ? new URL(image, Astro.site) : null;
       "image": imageUrl?.toString(),
       "author": {
         "@type": "Person",
-        "name": "IA Trends Blog"
+        "name": "Clodoaldo Ferreira"
       },
       "publisher": {
         "@type": "Organization",
@@ -75,14 +75,14 @@ const imageUrl = image ? new URL(image, Astro.site) : null;
     <header class="header">
       <nav class="nav">
         <div class="nav-container">
-          <a href="/" class="logo">
+          <a href={import.meta.env.BASE_URL} class="logo">
             <h1>IA Trends</h1>
           </a>
           <div class="nav-links">
-            <a href="/">Home</a>
-            <a href="/blog">Blog</a>
-            <a href="/categorias">Categorias</a>
-            <a href="/sobre">Sobre</a>
+            <a href={import.meta.env.BASE_URL}>Home</a>
+            <a href={`${import.meta.env.BASE_URL}blog`}>Blog</a>
+            <a href={`${import.meta.env.BASE_URL}categorias`}>Categorias</a>
+            <a href={`${import.meta.env.BASE_URL}sobre`}>Sobre</a>
           </div>
         </div>
       </nav>
@@ -121,8 +121,8 @@ const imageUrl = image ? new URL(image, Astro.site) : null;
       <div class="footer-content">
         <p>&copy; 2025 IA Trends Blog. Todos os direitos reservados.</p>
         <div class="footer-links">
-          <a href="/rss.xml">RSS</a>
-          <a href="/sitemap.xml">Sitemap</a>
+          <a href={`${import.meta.env.BASE_URL}rss.xml`}>RSS</a>
+          <a href={`${import.meta.env.BASE_URL}sitemap.xml`}>Sitemap</a>
         </div>
       </div>
     </footer>
