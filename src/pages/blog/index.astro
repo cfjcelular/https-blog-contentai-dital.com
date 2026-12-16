@@ -3,6 +3,42 @@ import Layout from '../../layouts/Layout.astro';
 
 const allPosts = [
   {
+    title: "Skydive: o ChatGPT agora opera seu computador por voz",
+    description: "A OpenAI apresentou o Skydive, recurso que faz o ChatGPT ver a tela e executar tarefas no Mac com instruções por voz ou texto.",
+    slug: "skydive-chatgpt-opera-computador",
+    category: "IA Generativa",
+    publishDate: "2026-12-16",
+    readTime: "6 min",
+    image: "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg"
+  },
+  {
+    title: "Machine Learning: Algoritmos que Estão Mudando o Mundo",
+    description: "Entenda os principais algoritmos de ML e como eles estão sendo aplicados em diferentes indústrias.",
+    slug: "machine-learning-algoritmos-mudando-mundo",
+    category: "Machine Learning",
+    publishDate: "2025-01-05",
+    readTime: "15 min",
+    image: "https://images.pexels.com/photos/8386422/pexels-photo-8386422.jpeg"
+  },
+  {
+    title: "Deep Learning: Redes Neurais e Visão Computacional",
+    description: "Explore as aplicações mais avançadas de deep learning em reconhecimento de imagens e processamento visual.",
+    slug: "deep-learning-redes-neurais-visao-computacional",
+    category: "Deep Learning",
+    publishDate: "2025-01-03",
+    readTime: "13 min",
+    image: "https://images.pexels.com/photos/8386425/pexels-photo-8386425.jpeg"
+  },
+  {
+    title: "Ética em IA: Desafios e Responsabilidades",
+    description: "Discussão sobre os dilemas éticos da inteligência artificial e como desenvolver IA responsável.",
+    slug: "etica-ia-desafios-responsabilidades",
+    category: "Ética em IA",
+    publishDate: "2025-01-01",
+    readTime: "11 min",
+    image: "https://images.pexels.com/photos/8386430/pexels-photo-8386430.jpeg"
+  },
+  {
     title: "ChatGPT-5: O Que Esperar da Próxima Geração de IA",
     description: "Descubra as principais novidades e melhorias que o ChatGPT-5 promete trazer para o mundo da inteligência artificial.",
     slug: "chatgpt-5-proxima-geracao",
@@ -28,8 +64,8 @@ const allPosts = [
     publishDate: "2025-01-08",
     readTime: "10 min",
     image: "https://images.pexels.com/photos/8386427/pexels-photo-8386427.jpeg"
-  },
-  { title: "Machine Learning: Algoritmos que Estão Mudando o Mundo", description: "Entenda os principais algoritmos de ML e como eles estão sendo aplicados em diferentes indústrias.", slug: "machine-learning-algoritmos-mudando-mundo", category: "Machine Learning", publishDate: "2025-01-05", readTime: "15 min", image: "https://images.pexels.com/photos/8386422/pexels-photo-8386422.jpeg" }, { title: "Deep Learning: Redes Neurais e Visão Computacional", description: "Explore as aplicações mais avançadas de deep learning em reconhecimento de imagens e processamento visual.", slug: "deep-learning-redes-neurais-visao-computacional", category: "Deep Learning", publishDate: "2025-01-03", readTime: "13 min", image: "https://images.pexels.com/photos/8386425/pexels-photo-8386425.jpeg" }, { title: "Ética em IA: Desafios e Responsabilidades", description: "Discussão sobre os dilemas éticos da inteligência artificial e como desenvolver IA responsável.", slug: "etica-ia-desafios-responsabilidades", category: "Ética em IA", publishDate: "2025-01-01", readTime: "11 min", image: "https://images.pexels.com/photos/8386430/pexels-photo-8386430.jpeg" } ];
+  }
+];
 
 // Ordenar posts por data (mais recente primeiro)
 const sortedPosts = allPosts.sort((a, b) => new Date(b.publishDate).getTime() - new Date(a.publishDate).getTime());
