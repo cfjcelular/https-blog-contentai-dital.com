@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "Skydive: o ChatGPT agora opera seu computador por voz",
+    description: "A OpenAI apresentou o Skydive, recurso que faz o ChatGPT ver a tela e executar tarefas no Mac com instruções por voz ou texto.",
+    link: `${import.meta.env.BASE_URL}blog/skydive-chatgpt-opera-computador`,
+    pubDate: new Date('2026-12-16'),
+  },
+  {
     title: "ChatGPT-5: O Que Esperar da Próxima Geração de IA",
     description: "Descubra as principais novidades e melhorias que o ChatGPT-5 promete trazer para o mundo da inteligência artificial.",
     link: `${import.meta.env.BASE_URL}blog/chatgpt-5-proxima-geracao`,

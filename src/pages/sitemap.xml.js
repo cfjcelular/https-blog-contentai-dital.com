@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'skydive-chatgpt-opera-computador',
+      lastmod: '2026-12-16'
+    },
+    {
       slug: 'chatgpt-5-proxima-geracao',
       lastmod: '2025-01-15'
     },
