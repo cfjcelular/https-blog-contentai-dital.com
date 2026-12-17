@@ -1,6 +1,17 @@
 // Sistema de posts automático - adicione novos posts aqui
 export const posts = [
   {
+    title: "Marco legal da IA avança na Câmara: o que muda para quem usa IA no negócio",
+    description: "A Câmara aprovou a urgência do PL 2.338/2023, que cria regras para a inteligência artificial no Brasil. Entenda o que já foi decidido, o que ainda falta e como pequenos negócios podem se preparar.",
+    slug: "marco-legal-ia-camara-urgencia",
+    category: "Ética em IA",
+    publishDate: "2026-12-17",
+    readTime: "5 min",
+    image: "https://images.pexels.com/photos/8386430/pexels-photo-8386430.jpeg",
+    tags: ["Marco Legal da IA", "Regulação", "Pequenos Negócios", "PL 2.338/2023", "Ética em IA"],
+    featured: true
+  },
+  {
     title: "Serasa Empresas: IA para cuidar do caixa e da cobrança pelo celular",
     description: "O novo aplicativo Serasa Empresas reúne agentes de IA para fluxo de caixa e cobrança, explicação do Score PJ e negociação de dívidas do CNPJ em um só lugar.",
     slug: "serasa-empresas-ia-pequenos-negocios",
