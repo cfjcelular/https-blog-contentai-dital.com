@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'marco-legal-ia-camara-urgencia',
+      lastmod: '2026-12-17'
+    },
+    {
       slug: 'serasa-empresas-ia-pequenos-negocios',
       lastmod: '2026-12-16'
     },

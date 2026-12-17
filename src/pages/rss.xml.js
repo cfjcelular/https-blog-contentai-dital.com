@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "Marco legal da IA avança na Câmara: o que muda para quem usa IA no negócio",
+    description: "A Câmara aprovou a urgência do PL 2.338/2023, que cria regras para a inteligência artificial no Brasil. Entenda o que já foi decidido, o que ainda falta e como pequenos negócios podem se preparar.",
+    link: `${import.meta.env.BASE_URL}blog/marco-legal-ia-camara-urgencia`,
+    pubDate: new Date('2026-12-17'),
+  },
+  {
     title: "Serasa Empresas: IA para cuidar do caixa e da cobrança pelo celular",
     description: "O novo aplicativo Serasa Empresas reúne agentes de IA para fluxo de caixa e cobrança, explicação do Score PJ e negociação de dívidas do CNPJ em um só lugar.",
     link: `${import.meta.env.BASE_URL}blog/serasa-empresas-ia-pequenos-negocios`,
