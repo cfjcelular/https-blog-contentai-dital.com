@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'claro-muse-agente-ia-atendimento',
+      lastmod: '2026-12-18'
+    },
+    {
       slug: 'marco-legal-ia-camara-urgencia',
       lastmod: '2026-12-17'
     },

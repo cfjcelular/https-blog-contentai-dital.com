@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "Claro estreia atendimento por agente de IA: o que muda para clientes e pequenos negócios",
+    description: "Clientes da Claro poderão usar o Muse, agente de IA da Meta, para agendar visita técnica e pedir roaming internacional. Entenda como funciona e o que pequenos negócios podem aprender com essa mudança.",
+    link: `${import.meta.env.BASE_URL}blog/claro-muse-agente-ia-atendimento`,
+    pubDate: new Date('2026-12-18'),
+  },
+  {
     title: "Marco legal da IA avança na Câmara: o que muda para quem usa IA no negócio",
     description: "A Câmara aprovou a urgência do PL 2.338/2023, que cria regras para a inteligência artificial no Brasil. Entenda o que já foi decidido, o que ainda falta e como pequenos negócios podem se preparar.",
     link: `${import.meta.env.BASE_URL}blog/marco-legal-ia-camara-urgencia`,
