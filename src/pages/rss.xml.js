@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "Google, OpenAI e Meta lançam modelos de IA no mesmo dia: o que muda para quem usa no negócio",
+    description: "Em 18 de dezembro, Google, OpenAI e Meta apresentaram modelos novos com focos diferentes: custo menor, voz com vídeo ao vivo e IA rodando no próprio computador. Entenda o que cada um significa na prática.",
+    link: `${import.meta.env.BASE_URL}blog/google-openai-meta-novos-modelos-ia`,
+    pubDate: new Date('2026-12-19'),
+  },
+  {
     title: "Claro estreia atendimento por agente de IA: o que muda para clientes e pequenos negócios",
     description: "Clientes da Claro poderão usar o Muse, agente de IA da Meta, para agendar visita técnica e pedir roaming internacional. Entenda como funciona e o que pequenos negócios podem aprender com essa mudança.",
     link: `${import.meta.env.BASE_URL}blog/claro-muse-agente-ia-atendimento`,

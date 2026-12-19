@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'google-openai-meta-novos-modelos-ia',
+      lastmod: '2026-12-19'
+    },
+    {
       slug: 'claro-muse-agente-ia-atendimento',
       lastmod: '2026-12-18'
     },
