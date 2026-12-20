@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'chatgpt-for-marketing-pequenos-negocios',
+      lastmod: '2026-12-20'
+    },
+    {
       slug: 'google-openai-meta-novos-modelos-ia',
       lastmod: '2026-12-19'
     },

@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "ChatGPT for Marketing: a OpenAI quer juntar sua campanha inteira em um só lugar",
+    description: "Lançado em 18 de dezembro, o ChatGPT for Marketing aprende o jeito da sua marca e se conecta a quase 50 ferramentas de pesquisa, design, vídeo e e-mail. Veja o que muda para pequenos negócios.",
+    link: `${import.meta.env.BASE_URL}blog/chatgpt-for-marketing-pequenos-negocios`,
+    pubDate: new Date('2026-12-20'),
+  },
+  {
     title: "Google, OpenAI e Meta lançam modelos de IA no mesmo dia: o que muda para quem usa no negócio",
     description: "Em 18 de dezembro, Google, OpenAI e Meta apresentaram modelos novos com focos diferentes: custo menor, voz com vídeo ao vivo e IA rodando no próprio computador. Entenda o que cada um significa na prática.",
     link: `${import.meta.env.BASE_URL}blog/google-openai-meta-novos-modelos-ia`,
