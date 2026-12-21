@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "NVIDIA lança o NOCA: um freio de segurança para agentes de IA que usam o computador",
+    description: "Apresentado em 18 de dezembro, o NOCA é um kit aberto da NVIDIA com cinco controles fora do modelo para limitar o que um agente de IA pode fazer ao clicar, digitar e navegar por você.",
+    link: `${import.meta.env.BASE_URL}blog/nvidia-noca-agentes-ia-seguranca-computador`,
+    pubDate: new Date('2026-12-21'),
+  },
+  {
     title: "ChatGPT for Marketing: a OpenAI quer juntar sua campanha inteira em um só lugar",
     description: "Lançado em 18 de dezembro, o ChatGPT for Marketing aprende o jeito da sua marca e se conecta a quase 50 ferramentas de pesquisa, design, vídeo e e-mail. Veja o que muda para pequenos negócios.",
     link: `${import.meta.env.BASE_URL}blog/chatgpt-for-marketing-pequenos-negocios`,

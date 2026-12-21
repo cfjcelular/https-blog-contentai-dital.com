@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'nvidia-noca-agentes-ia-seguranca-computador',
+      lastmod: '2026-12-21'
+    },
+    {
       slug: 'chatgpt-for-marketing-pequenos-negocios',
       lastmod: '2026-12-20'
     },
