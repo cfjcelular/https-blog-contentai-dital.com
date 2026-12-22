@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'claude-opus-sonnet-5-6-anthropic',
+      lastmod: '2026-12-22'
+    },
+    {
       slug: 'nvidia-noca-agentes-ia-seguranca-computador',
       lastmod: '2026-12-21'
     },

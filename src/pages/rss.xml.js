@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "Claude Opus 5.6 e Sonnet 5.6: a Anthropic melhora a IA sem aumentar o preço",
+    description: "Lançados em 21 de dezembro, os novos Claude Opus 5.6 e Sonnet 5.6 mantêm os preços da geração anterior, e o Sonnet vira o modelo padrão do plano grátis. Veja o que muda para quem usa IA no trabalho e no negócio.",
+    link: `${import.meta.env.BASE_URL}blog/claude-opus-sonnet-5-6-anthropic`,
+    pubDate: new Date('2026-12-22'),
+  },
+  {
     title: "NVIDIA lança o NOCA: um freio de segurança para agentes de IA que usam o computador",
     description: "Apresentado em 18 de dezembro, o NOCA é um kit aberto da NVIDIA com cinco controles fora do modelo para limitar o que um agente de IA pode fazer ao clicar, digitar e navegar por você.",
     link: `${import.meta.env.BASE_URL}blog/nvidia-noca-agentes-ia-seguranca-computador`,
