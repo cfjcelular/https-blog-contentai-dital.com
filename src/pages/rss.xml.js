@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "ANPD publica agenda para regular a IA generativa: o que muda para pequenos negócios",
+    description: "Publicada em 22 de dezembro, a Agenda Regulatória 2027–2028 da ANPD reúne 21 ações sobre IA generativa, chatbots e proteção de dados. Entenda o que já vale, o que vem depois e como se preparar.",
+    link: `${import.meta.env.BASE_URL}blog/anpd-agenda-regulatoria-2027-2028-ia-generativa`,
+    pubDate: new Date('2026-12-23'),
+  },
+  {
     title: "Claude Opus 5.6 e Sonnet 5.6: a Anthropic melhora a IA sem aumentar o preço",
     description: "Lançados em 21 de dezembro, os novos Claude Opus 5.6 e Sonnet 5.6 mantêm os preços da geração anterior, e o Sonnet vira o modelo padrão do plano grátis. Veja o que muda para quem usa IA no trabalho e no negócio.",
     link: `${import.meta.env.BASE_URL}blog/claude-opus-sonnet-5-6-anthropic`,

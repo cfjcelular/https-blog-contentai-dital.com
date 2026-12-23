@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'anpd-agenda-regulatoria-2027-2028-ia-generativa',
+      lastmod: '2026-12-23'
+    },
+    {
       slug: 'claude-opus-sonnet-5-6-anthropic',
       lastmod: '2026-12-22'
     },
