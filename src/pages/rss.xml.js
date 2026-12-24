@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "Proton Translate: tradutor com IA gratuito promete não guardar o que você traduz",
+    description: "Lançado em 21 de dezembro, o Proton Translate traduz textos, imagens e documentos em 75 idiomas pelo navegador, sem conta para começar, e promete não guardar registros nem usar seu conteúdo para treinar IA.",
+    link: `${import.meta.env.BASE_URL}blog/proton-translate-tradutor-ia-privado-gratuito`,
+    pubDate: new Date('2026-12-24'),
+  },
+  {
     title: "ANPD publica agenda para regular a IA generativa: o que muda para pequenos negócios",
     description: "Publicada em 22 de dezembro, a Agenda Regulatória 2027–2028 da ANPD reúne 21 ações sobre IA generativa, chatbots e proteção de dados. Entenda o que já vale, o que vem depois e como se preparar.",
     link: `${import.meta.env.BASE_URL}blog/anpd-agenda-regulatoria-2027-2028-ia-generativa`,

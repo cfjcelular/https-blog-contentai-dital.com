@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'proton-translate-tradutor-ia-privado-gratuito',
+      lastmod: '2026-12-24'
+    },
+    {
       slug: 'anpd-agenda-regulatoria-2027-2028-ia-generativa',
       lastmod: '2026-12-23'
     },
