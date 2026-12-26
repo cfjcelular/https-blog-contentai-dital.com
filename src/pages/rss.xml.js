@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "Amazon abre a porta para agentes de IA de compras — e negocia com OpenAI e Meta",
+    description: "Depois de bloquear assistentes de outras empresas, a Amazon fez sua primeira parceria com um agente externo e, segundo o Financial Times de 25 de dezembro, conversa com OpenAI e Meta. Veja o que muda para quem vende e compra online.",
+    link: `${import.meta.env.BASE_URL}blog/amazon-agentes-ia-compras-openai-meta`,
+    pubDate: new Date('2026-12-26'),
+  },
+  {
     title: "Proton Translate: tradutor com IA gratuito promete não guardar o que você traduz",
     description: "Lançado em 21 de dezembro, o Proton Translate traduz textos, imagens e documentos em 75 idiomas pelo navegador, sem conta para começar, e promete não guardar registros nem usar seu conteúdo para treinar IA.",
     link: `${import.meta.env.BASE_URL}blog/proton-translate-tradutor-ia-privado-gratuito`,

@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'amazon-agentes-ia-compras-openai-meta',
+      lastmod: '2026-12-26'
+    },
+    {
       slug: 'proton-translate-tradutor-ia-privado-gratuito',
       lastmod: '2026-12-24'
     },
