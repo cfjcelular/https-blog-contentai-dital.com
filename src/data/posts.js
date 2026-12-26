@@ -1,6 +1,17 @@
 // Sistema de posts automático - adicione novos posts aqui
 export const posts = [
   {
+    title: "Amazon abre a porta para agentes de IA de compras — e negocia com OpenAI e Meta",
+    description: "Depois de bloquear assistentes de outras empresas, a Amazon fez sua primeira parceria com um agente externo e, segundo o Financial Times de 25 de dezembro, conversa com OpenAI e Meta. Veja o que muda para quem vende e compra online.",
+    slug: "amazon-agentes-ia-compras-openai-meta",
+    category: "Automação",
+    publishDate: "2026-12-26",
+    readTime: "5 min",
+    image: "https://images.pexels.com/photos/8386427/pexels-photo-8386427.jpeg",
+    tags: ["Amazon", "Agentes de IA", "Comércio Agêntico", "Pequenos Negócios", "Alexa for Shopping"],
+    featured: true
+  },
+  {
     title: "Proton Translate: tradutor com IA gratuito promete não guardar o que você traduz",
     description: "Lançado em 21 de dezembro, o Proton Translate traduz textos, imagens e documentos em 75 idiomas pelo navegador, sem conta para começar, e promete não guardar registros nem usar seu conteúdo para treinar IA.",
     slug: "proton-translate-tradutor-ia-privado-gratuito",
