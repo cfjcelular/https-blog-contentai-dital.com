@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "Soberano 2: o Piauí lança uma IA brasileira que lê texto e imagem",
+    description: "Lançado em 26 de dezembro, o Soberano 2 é a nova geração da IA pública brasileira do projeto SoberanIA: entende texto e imagem na mesma consulta, lê documentos oito vezes mais longos e chega a órgãos contratantes em janeiro de 2027.",
+    link: `${import.meta.env.BASE_URL}blog/soberano-2-ia-brasileira-piaui`,
+    pubDate: new Date('2026-12-27'),
+  },
+  {
     title: "Amazon abre a porta para agentes de IA de compras — e negocia com OpenAI e Meta",
     description: "Depois de bloquear assistentes de outras empresas, a Amazon fez sua primeira parceria com um agente externo e, segundo o Financial Times de 25 de dezembro, conversa com OpenAI e Meta. Veja o que muda para quem vende e compra online.",
     link: `${import.meta.env.BASE_URL}blog/amazon-agentes-ia-compras-openai-meta`,
