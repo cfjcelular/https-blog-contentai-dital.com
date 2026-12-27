@@ -1,6 +1,17 @@
 // Sistema de posts automático - adicione novos posts aqui
 export const posts = [
   {
+    title: "Soberano 2: o Piauí lança uma IA brasileira que lê texto e imagem",
+    description: "Lançado em 26 de dezembro, o Soberano 2 é a nova geração da IA pública brasileira do projeto SoberanIA: entende texto e imagem na mesma consulta, lê documentos oito vezes mais longos e chega a órgãos contratantes em janeiro de 2027.",
+    slug: "soberano-2-ia-brasileira-piaui",
+    category: "IA Generativa",
+    publishDate: "2026-12-27",
+    readTime: "5 min",
+    image: "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg",
+    tags: ["Soberano 2", "SoberanIA", "IA Brasileira", "Piauí", "Pequenos Negócios"],
+    featured: true
+  },
+  {
     title: "Amazon abre a porta para agentes de IA de compras — e negocia com OpenAI e Meta",
     description: "Depois de bloquear assistentes de outras empresas, a Amazon fez sua primeira parceria com um agente externo e, segundo o Financial Times de 25 de dezembro, conversa com OpenAI e Meta. Veja o que muda para quem vende e compra online.",
     slug: "amazon-agentes-ia-compras-openai-meta",
