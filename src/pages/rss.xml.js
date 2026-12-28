@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "Marco legal da IA fica para fevereiro de 2027: o que muda para pequenos negócios",
+    description: "A Câmara adiou para fevereiro de 2027 a votação do PL 2.338/2023, o marco legal da IA. Entenda por que o texto travou, o que ainda pode mudar e como pequenos negócios podem usar esse tempo para se preparar.",
+    link: `${import.meta.env.BASE_URL}blog/marco-legal-ia-votacao-fevereiro-2027`,
+    pubDate: new Date('2026-12-28'),
+  },
+  {
     title: "Soberano 2: o Piauí lança uma IA brasileira que lê texto e imagem",
     description: "Lançado em 26 de dezembro, o Soberano 2 é a nova geração da IA pública brasileira do projeto SoberanIA: entende texto e imagem na mesma consulta, lê documentos oito vezes mais longos e chega a órgãos contratantes em janeiro de 2027.",
     link: `${import.meta.env.BASE_URL}blog/soberano-2-ia-brasileira-piaui`,

@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'marco-legal-ia-votacao-fevereiro-2027',
+      lastmod: '2026-12-28'
+    },
+    {
       slug: 'soberano-2-ia-brasileira-piaui',
       lastmod: '2026-12-27'
     },
