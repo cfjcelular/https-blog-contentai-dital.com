@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'codex-cloud-cria-testa-app-iphone-pelo-celular',
+      lastmod: '2026-12-29'
+    },
+    {
       slug: 'marco-legal-ia-votacao-fevereiro-2027',
       lastmod: '2026-12-28'
     },

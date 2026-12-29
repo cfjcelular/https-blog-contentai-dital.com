@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "Codex Cloud: agora dá para criar e testar app de iPhone pelo próprio celular",
+    description: "Anunciado em 28 de dezembro, o novo recurso do Codex Cloud permite descrever um app de iPhone ou iPad, testar uma prévia ao vivo ao lado da conversa e pedir ajustes em texto — sem instalar o Xcode. Veja o que já funciona e o que ainda depende de um Mac.",
+    link: `${import.meta.env.BASE_URL}blog/codex-cloud-cria-testa-app-iphone-pelo-celular`,
+    pubDate: new Date('2026-12-29'),
+  },
+  {
     title: "Marco legal da IA fica para fevereiro de 2027: o que muda para pequenos negócios",
     description: "A Câmara adiou para fevereiro de 2027 a votação do PL 2.338/2023, o marco legal da IA. Entenda por que o texto travou, o que ainda pode mudar e como pequenos negócios podem usar esse tempo para se preparar.",
     link: `${import.meta.env.BASE_URL}blog/marco-legal-ia-votacao-fevereiro-2027`,
