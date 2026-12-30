@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'powerpoint-copilot-slides-video-narrado-clipchamp',
+      lastmod: '2026-12-30'
+    },
+    {
       slug: 'codex-cloud-cria-testa-app-iphone-pelo-celular',
       lastmod: '2026-12-29'
     },
