@@ -1,6 +1,17 @@
 // Sistema de posts automático - adicione novos posts aqui
 export const posts = [
   {
+    title: "PowerPoint ganha vídeo narrado com Copilot: slides viram MP4 sem gravar sua voz",
+    description: "Em liberação desde o fim de dezembro, o novo recurso do PowerPoint usa o Copilot para transformar uma apresentação em vídeo narrado, com roteiro e voz gerados por IA e edição no Clipchamp. Veja quem pode usar, o que conferir antes e os limites.",
+    slug: "powerpoint-copilot-slides-video-narrado-clipchamp",
+    category: "Automação",
+    publishDate: "2026-12-30",
+    readTime: "5 min",
+    image: "https://images.pexels.com/photos/8386427/pexels-photo-8386427.jpeg",
+    tags: ["Microsoft", "PowerPoint", "Copilot", "Clipchamp", "Pequenos Negócios"],
+    featured: true
+  },
+  {
     title: "Codex Cloud: agora dá para criar e testar app de iPhone pelo próprio celular",
     description: "Anunciado em 28 de dezembro, o novo recurso do Codex Cloud permite descrever um app de iPhone ou iPad, testar uma prévia ao vivo ao lado da conversa e pedir ajustes em texto — sem instalar o Xcode. Veja o que já funciona e o que ainda depende de um Mac.",
     slug: "codex-cloud-cria-testa-app-iphone-pelo-celular",
