@@ -1,6 +1,17 @@
 // Sistema de posts automático - adicione novos posts aqui
 export const posts = [
   {
+    title: "Grok 5 entra em teste com 10 mil usuários: o que muda para quem usa IA no negócio",
+    description: "Um dia depois de abrir o beta, Elon Musk anunciou em 1º de janeiro a expansão do Grok 5 de 1 mil para 10 mil usuários. Veja quem pode testar, o que o modelo promete e por que ainda não é hora de trocar suas ferramentas.",
+    slug: "grok-5-beta-expande-10-mil-usuarios",
+    category: "IA Generativa",
+    publishDate: "2027-01-02",
+    readTime: "5 min",
+    image: "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg",
+    tags: ["Grok 5", "Elon Musk", "SpaceXSI", "Modelos de IA", "Pequenos Negócios"],
+    featured: true
+  },
+  {
     title: "PowerPoint ganha vídeo narrado com Copilot: slides viram MP4 sem gravar sua voz",
     description: "Em liberação desde o fim de dezembro, o novo recurso do PowerPoint usa o Copilot para transformar uma apresentação em vídeo narrado, com roteiro e voz gerados por IA e edição no Clipchamp. Veja quem pode usar, o que conferir antes e os limites.",
     slug: "powerpoint-copilot-slides-video-narrado-clipchamp",
