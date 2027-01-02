@@ -3,6 +3,10 @@ export async function GET() {
   
   const posts = [
     {
+      slug: 'grok-5-beta-expande-10-mil-usuarios',
+      lastmod: '2027-01-02'
+    },
+    {
       slug: 'powerpoint-copilot-slides-video-narrado-clipchamp',
       lastmod: '2026-12-30'
     },

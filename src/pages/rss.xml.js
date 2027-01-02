@@ -2,6 +2,12 @@ import rss from '@astrojs/rss';
 
 const posts = [
   {
+    title: "Grok 5 entra em teste com 10 mil usuários: o que muda para quem usa IA no negócio",
+    description: "Um dia depois de abrir o beta, Elon Musk anunciou em 1º de janeiro a expansão do Grok 5 de 1 mil para 10 mil usuários. Veja quem pode testar, o que o modelo promete e por que ainda não é hora de trocar suas ferramentas.",
+    link: `${import.meta.env.BASE_URL}blog/grok-5-beta-expande-10-mil-usuarios`,
+    pubDate: new Date('2027-01-02'),
+  },
+  {
     title: "PowerPoint ganha vídeo narrado com Copilot: slides viram MP4 sem gravar sua voz",
     description: "Em liberação desde o fim de dezembro, o novo recurso do PowerPoint usa o Copilot para transformar uma apresentação em vídeo narrado, com roteiro e voz gerados por IA e edição no Clipchamp. Veja quem pode usar, o que conferir antes e os limites.",
     link: `${import.meta.env.BASE_URL}blog/powerpoint-copilot-slides-video-narrado-clipchamp`,
